@@ -8,14 +8,14 @@ data:
   app-config.yaml: |
     app:
       title: Red Hat Developer Hub
-      baseUrl: https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io
+      baseUrl: https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io
     backend:
       auth:
         keys:
           - secret: ${BACKEND_SECRET}
-      baseUrl: https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io
+      baseUrl: https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io
       cors:
-        origin: https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io
+        origin: https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io
       reading:
         allow:
           - host: raw.githubusercontent.com
@@ -29,10 +29,10 @@ data:
       providers:
         oidc:
           production:
-            metadataUrl: "https://keycloak-rhdh-operator.apps.cluster-qcdx4.dyn.redhatworkshops.io/realms/rhdh"
+            metadataUrl: "https://keycloak-rhdh-operator.apps.cluster-wqhps.dyn.redhatworkshops.io/realms/rhdh"
             clientId: rhdh
             clientSecret: developer-hub-secret
-            callbackUrl: https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io/api/auth/oidc/handler/frame
+            callbackUrl: https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io/api/auth/oidc/handler/frame
             prompt: login
             signIn:
               resolvers:
@@ -44,7 +44,7 @@ data:
       providers:
         keycloakOrg:
           default:
-            baseUrl: "https://keycloak-rhdh-operator.apps.cluster-qcdx4.dyn.redhatworkshops.io"
+            baseUrl: "https://keycloak-rhdh-operator.apps.cluster-wqhps.dyn.redhatworkshops.io"
             loginRealm: "rhdh"
             realm: "rhdh"
             clientId: rhdh

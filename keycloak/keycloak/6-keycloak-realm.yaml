@@ -35,10 +35,10 @@ spec:
         protocol: openid-connect
         publicClient: false
         redirectUris:
-          - "https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io/api/auth/*"
-        rootUrl: "https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io"
-        adminUrl: "https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io"
-        baseUrl: "https://rhdh.apps.cluster-qcdx4.dyn.redhatworkshops.io"
+          - "https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io/api/auth/*"
+        rootUrl: "https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io"
+        adminUrl: "https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io"
+        baseUrl: "https://rhdh.apps.cluster-wqhps.dyn.redhatworkshops.io"
         webOrigins:
           - "+"
         secret: "developer-hub-secret"
