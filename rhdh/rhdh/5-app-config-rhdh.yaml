@@ -19,6 +19,9 @@ data:
       reading:
         allow:
           - host: raw.githubusercontent.com
+          - host: '*.apps.cluster-qcdx4.dyn.redhatworkshops.io'
+            paths:
+              - /v3/api-docs
     auth:
       environment: production
       session:
@@ -65,7 +68,7 @@ data:
         - type: config
           clusters:
             - name: openshift-cluster
-              url: https://api.cluster-<GUID>.dynamic.redhatworkshops.io:6443
+              url: https://api.cluster-qcdx4.dyn.redhatworkshops.io:6443
               authProvider: serviceAccount
               skipTLSVerify: true
               serviceAccountToken: ${K8S_SA_TOKEN}
@@ -75,4 +78,12 @@ data:
                   plural: 'routes'
     scaffolder:
       github:
-        token: ${GITHUB_TOKEN}                    
+        token: ${GITHUB_TOKEN}
+    argocd:
+      appLocatorMethods:
+        - type: config
+          instances:
+            - name: default
+              url: http://openshift-gitops-server.openshift-gitops.svc:80
+              username: ${ARGOCD_USERNAME}
+              password: ${ARGOCD_PASSWORD}                    
