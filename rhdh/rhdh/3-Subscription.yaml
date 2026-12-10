@@ -10,9 +10,10 @@ metadata:
     olm.operatorGroup: rhdh-operator
     rhdh.openshift.io/display-name: "Red Hat Developer Hub"
 spec:
-  channel: fast
-  installPlanApproval: Automatic
+  channel: fast-1.5
+  installPlanApproval: Manual
   name: rhdh
   source: redhat-operators
   sourceNamespace: openshift-marketplace
+  startingCSV: rhdh-operator.v1.5.3
 ...
