@@ -12,8 +12,8 @@ spec:
     httpPort: 8090
     tlsSecret: my-tls-secret
   hostname:
-    adminUrl: 'https://keycloak-rhdh-operator.apps.cluster-qcdx4.dyn.redhatworkshops.io'
-    hostname: keycloak-rhdh-operator.apps.cluster-qcdx4.dyn.redhatworkshops.io
+    adminUrl: 'https://keycloak-rhdh-operator.apps.cluster-wqhps.dyn.redhatworkshops.io'
+    hostname: keycloak-rhdh-operator.apps.cluster-wqhps.dyn.redhatworkshops.io
   instances: 1
   db:
     vendor: postgres
