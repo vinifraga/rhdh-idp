@@ -18,7 +18,7 @@ data:
         disabled: false
       - package: './dynamic-plugins/dist/backstage-plugin-kubernetes-backend-dynamic'
         disabled: false
-      - package: oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-backstage-plugin-argo-cd-backend:bs_1.49.4__4.8.0
+      - package: './dynamic-plugins/dist/backstage-community-plugin-redhat-argocd'
         disabled: false
-      - package: oci://ghcr.io/redhat-developer/rhdh-plugin-export-overlays/roadiehq-scaffolder-backend-argocd:bs_1.49.4__1.8.1
+      - package: './dynamic-plugins/dist/roadiehq-scaffolder-backend-argocd-dynamic'
         disabled: false

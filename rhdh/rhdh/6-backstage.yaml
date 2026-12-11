@@ -9,6 +9,15 @@ metadata:
 spec:
   database:
     enableLocalDb: true
+  deployment:
+    patch:
+      spec:
+        template:
+          spec:
+            containers:
+              - name: backstage-backend
+                startupProbe:
+                  failureThreshold: 15
   application:
     dynamicPluginsConfigMapName: dynamic-plugins-rhdh
     appConfig:

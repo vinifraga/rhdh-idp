@@ -19,7 +19,7 @@ data:
       reading:
         allow:
           - host: raw.githubusercontent.com
-          - host: '*.apps.cluster-qcdx4.dyn.redhatworkshops.io'
+          - host: '*.apps.cluster-wqhps.dyn.redhatworkshops.io'
             paths:
               - /v3/api-docs
     auth:
@@ -68,7 +68,7 @@ data:
         - type: config
           clusters:
             - name: openshift-cluster
-              url: https://api.cluster-qcdx4.dyn.redhatworkshops.io:6443
+              url: https://api.cluster-wqhps.dyn.redhatworkshops.io:6443
               authProvider: serviceAccount
               skipTLSVerify: true
               serviceAccountToken: ${K8S_SA_TOKEN}
